@@ -1,0 +1,267 @@
+{
+  "title": "Agenda eventi culturali",
+  "description": "Calendario di eventi della biblioteca con iscrizioni e disponibilità dei posti.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-eventi",
+      "title": "Calendario eventi",
+      "description": "Eventi culturali in programma e posti ancora disponibili.",
+      "metrics": [
+        {
+          "label": "Eventi in programma",
+          "value": "8"
+        },
+        {
+          "label": "Iscrizioni ricevute",
+          "value": "94"
+        },
+        {
+          "label": "Posti rimasti",
+          "value": "36"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "10:00",
+          "Storie tra le nuvole",
+          "Lettura",
+          "8"
+        ],
+        [
+          "12/06/2026",
+          "16:30",
+          "Piccolo laboratorio di carta",
+          "Laboratorio",
+          "4"
+        ],
+        [
+          "13/06/2026",
+          "11:00",
+          "Viaggio nei mondi fantastici",
+          "Lettura",
+          "12"
+        ],
+        [
+          "14/06/2026",
+          "17:00",
+          "Suoni e parole",
+          "Incontro",
+          "6"
+        ],
+        [
+          "15/06/2026",
+          "10:30",
+          "Illustrare una fiaba",
+          "Laboratorio",
+          "3"
+        ],
+        [
+          "16/06/2026",
+          "16:00",
+          "Racconti al chiarore",
+          "Lettura",
+          "1"
+        ],
+        [
+          "17/06/2026",
+          "18:00",
+          "Parole in cerchio",
+          "Incontro",
+          "2"
+        ],
+        [
+          "18/06/2026",
+          "15:30",
+          "Segnalibri creativi",
+          "Laboratorio",
+          "0"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Evento",
+        "Categoria",
+        "Posti disponibili"
+      ]
+    },
+    {
+      "id": "iscrizioni-eventi",
+      "title": "Iscrizioni",
+      "description": "Partecipanti iscritti agli eventi, con stato e riferimento alla prenotazione.",
+      "metrics": [
+        {
+          "label": "Iscrizioni confermate",
+          "value": "6"
+        },
+        {
+          "label": "In attesa",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Evento",
+        "Categoria",
+        "Stato iscrizione",
+        "Posti richiesti"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "Storie tra le nuvole",
+          "Lettura",
+          "Confermata",
+          "1"
+        ],
+        [
+          "12/06/2026",
+          "Piccolo laboratorio di carta",
+          "Laboratorio",
+          "Confermata",
+          "1"
+        ],
+        [
+          "13/06/2026",
+          "Viaggio nei mondi fantastici",
+          "Lettura",
+          "In attesa",
+          "2"
+        ],
+        [
+          "14/06/2026",
+          "Suoni e parole",
+          "Incontro",
+          "Confermata",
+          "1"
+        ],
+        [
+          "15/06/2026",
+          "Illustrare una fiaba",
+          "Laboratorio",
+          "Confermata",
+          "1"
+        ],
+        [
+          "16/06/2026",
+          "Racconti al chiarore",
+          "Lettura",
+          "Confermata",
+          "1"
+        ],
+        [
+          "17/06/2026",
+          "Parole in cerchio",
+          "In attesa",
+          "1",
+          "—"
+        ],
+        [
+          "18/06/2026",
+          "Segnalibri creativi",
+          "Laboratorio",
+          "Confermata",
+          "2"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Evento",
+        "Categoria",
+        "Stato iscrizione",
+        "Posti richiesti"
+      ]
+    },
+    {
+      "id": "categorie-eventi",
+      "title": "Categorie e disponibilità",
+      "description": "Riepilogo degli eventi per tipologia e fasce di posti rimasti.",
+      "metrics": [
+        {
+          "label": "Letture",
+          "value": "3"
+        },
+        {
+          "label": "Laboratori",
+          "value": "3"
+        },
+        {
+          "label": "Incontri",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Evento",
+        "Categoria",
+        "Posti disponibili"
+      ],
+      "rows": [
+        [
+          "12/06/2026",
+          "Storie tra le nuvole",
+          "Lettura",
+          "8"
+        ],
+        [
+          "12/06/2026",
+          "Piccolo laboratorio di carta",
+          "Laboratorio",
+          "4"
+        ],
+        [
+          "13/06/2026",
+          "Viaggio nei mondi fantastici",
+          "Lettura",
+          "12"
+        ],
+        [
+          "14/06/2026",
+          "Suoni e parole",
+          "Incontro",
+          "6"
+        ],
+        [
+          "15/06/2026",
+          "Illustrare una fiaba",
+          "Laboratorio",
+          "3"
+        ],
+        [
+          "16/06/2026",
+          "Racconti al chiarore",
+          "Lettura",
+          "1"
+        ],
+        [
+          "17/06/2026",
+          "Parole in cerchio",
+          "Incontro",
+          "2"
+        ],
+        [
+          "18/06/2026",
+          "Segnalibri creativi",
+          "Laboratorio",
+          "0"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Evento",
+        "Categoria",
+        "Posti disponibili"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
